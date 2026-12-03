@@ -69,6 +69,9 @@
 <li><a href="#hotspot-on-by-itself">Hotspot on by itself</a></li>
 <li><a href="#what-is-normal">What is normal</a></li>
 <li><a href="#the-connection-test">The connection test</a></li>
+<li><a href="#battery-for-google-maps">Battery for Google Maps</a></li>
+<li><a href="#the-arrival-window">The arrival window</a></li>
+<li><a href="#open-the-car-destination-in-waze">Open the car's destination in Waze</a></li>
 </ul>
 <p class="toc-h">TROUBLESHOOTING</p>
 <ul>
@@ -82,6 +85,10 @@
 <li><a href="#no-sound-when-this-phone-is-the-screen">No sound when this phone is the screen</a></li>
 <li><a href="#phone-needs-to-cool-down-or-phone-is-hot">&quot;Phone needs to cool down&quot; or &quot;Phone is hot&quot;</a></li>
 <li><a href="#older-tesla-with-an-intel-atom-processor">Older Tesla with an Intel Atom processor</a></li>
+<li><a href="#tesla-navigation-and-waze-both-speak">Tesla's navigation and Waze both speak</a></li>
+<li><a href="#google-maps-shows-no-battery">Google Maps shows no battery</a></li>
+<li><a href="#media-buttons-went-to-tesla-player">The car's media buttons went to Tesla's own player</a></li>
+<li><a href="#phone-stops-paath">PAATH stops by itself during a drive</a></li>
 <li><a href="#still-stuck">Still stuck?</a></li>
 </ul>
 </nav>
@@ -95,6 +102,7 @@
 <ul class="steps">
 <li>Your phone runs Android Auto as if it were plugged into a car. PAATH takes the picture and sound and sends them to your Tesla's browser over your phone's hotspot. You use Android Auto on the car's screen while the phone stays in your pocket.</li>
 <li>PAATH is free and provided as is, without warranty. You stay responsible while driving; follow your local laws on screens in the car.</li>
+<li>Sound: in Settings, Video &amp; Sound, choose where Android Auto's sound plays: the car page, the car's Bluetooth, or this phone. With this phone, the car's own player (like Spotify) keeps playing and the navigation voice comes from the phone's speaker.</li>
 </ul>
 
 </div>
@@ -119,6 +127,7 @@
 <ul class="steps">
 <li>Use 5 GHz if your phone offers it and your car connects to it.</li>
 <li>Otherwise use 2.4 GHz and set the broadcast channel to 11.</li>
+<li>On 2.4 GHz, music playing over Bluetooth can keep the car from joining the hotspot. With Bluetooth sound and auto-start on: in Settings, Car, turn on Hold the music until the car joins. PAATH pauses the music until the car joins.</li>
 <li><span class="tag tag-samsung">SAMSUNG</span> The broadcast channel setting (tap Band, then Advanced) only appears when Auto Hotspot and Wi-Fi sharing are off. A change takes effect once you turn Mobile Hotspot off and on.</li>
 <li><span class="tag tag-others">OTHER PHONES</span> Look for a channel or broadcast channel option in your hotspot settings. Not every phone has one.</li>
 <li>Keep mobile data on. The car leaves a hotspot that has no internet within a second.</li>
@@ -168,6 +177,47 @@
 <li>Run it again from Settings, Video &amp; Sound, with PAATH open in the car.</li>
 </ul>
 <p class="inapp">In the app: the VIDEO &amp; SOUND SETTINGS button on the HELP page.</p>
+</div>
+</details>
+<details class="entry" id="battery-for-google-maps">
+<summary><span class="mk" aria-hidden="true"></span><span>Battery for Google Maps</span></summary>
+<div class="entry-body">
+<ol class="steps">
+<li>Google Maps can show your Tesla's battery on arrival and suggest charging stops. PAATH reads the battery from the car over Bluetooth and gives it to Google Maps while Android Auto runs. It needs Android 13 or newer.</li>
+<li>In Settings, Car, tap SET UP on your car's battery row (setup offers it too).</li>
+<li>Point the camera at the VIN: it is on the label in the driver's door frame, and on the car's screen under Controls, then Software. You can also paste it from the Tesla app or type it.</li>
+<li>Stay next to the car and wake it: open a door or touch its screen. Tap FIND MY CAR and pick your car in Android's list.</li>
+<li>Lay your key card on the console, behind the cup holders, then confirm the new key on the car's screen.</li>
+<li>PAATH's key only reads: it never unlocks or drives the car. PAATH reads the car every 30 seconds while Android Auto runs.</li>
+<li>To stop sending the battery, turn off Send the battery to Google Maps. To remove the key, tap DELETE KEY ON PHONE, then remove it under Locks on the car's screen.</li>
+</ol>
+
+</div>
+</details>
+<details class="entry" id="the-arrival-window">
+<summary><span class="mk" aria-hidden="true"></span><span>The arrival window</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>When the car's own navigation has a destination, a see-through window on the car page shows the battery at arrival, the time of arrival and the distance left.</li>
+<li>Drag it by its title. The button at the end of the title folds it into a small battery pill; the slider sets how see-through it is.</li>
+<li>Turn it on or off in Settings, Car, with Arrival window on the car page. It needs PAATH's key on the car (Battery for Google Maps).</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="open-the-car-destination-in-waze">
+<summary><span class="mk" aria-hidden="true"></span><span>Open the car's destination in Waze</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>Set a destination on the car's screen. Tap Open in Waze in the arrival window: Waze starts the route, and you open Waze on the car page to see it.</li>
+<li>PAATH never opens it while the phone is locked. With the phone in use it opens at once; when it is locked, the window says so and the route opens as soon as you unlock.</li>
+<li>To have it open with the screen off too, keep the phone unlocked in the car: in Settings, Car, tap SHOW ME HOW next to Keep the phone unlocked in the car.</li>
+<li>Open the car's destination automatically (Settings, Car, ARRIVAL WINDOW) opens each new destination in Waze by itself.</li>
+<li>Turn the screen off once the route starts: after PAATH turned the screen on to open the route, it turns it off again once Waze starts the route. It uses an Android accessibility service, and asks you first.</li>
+<li>Navigation app: Automatic learns which app you navigate with in Android Auto. With Google Maps nothing is sent: Maps shows the battery at arrival itself.</li>
+<li>With a Supercharger stop on the car's route, Waze goes to the stop first.</li>
+</ul>
+
 </div>
 </details>
 </section>
@@ -278,6 +328,52 @@
 <li>To see your car's processor: Controls, Software, Additional Vehicle Information.</li>
 </ol>
 <p class="inapp">In the app: the VIDEO &amp; SOUND SETTINGS button on the HELP page.</p>
+</div>
+</details>
+<details class="entry" id="tesla-navigation-and-waze-both-speak">
+<summary><span class="mk" aria-hidden="true"></span><span>Tesla's navigation and Waze both speak</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>When PAATH opens the car's destination in Waze from the arrival window, Tesla's own navigation keeps guiding too.</li>
+<li>Mute Tesla's navigation voice so only Waze speaks. Keep Tesla's route: the battery at arrival comes from it.</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="google-maps-shows-no-battery">
+<summary><span class="mk" aria-hidden="true"></span><span>Google Maps shows no battery</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>The battery reaches Google Maps only while Android Auto runs through PAATH and the car is within Bluetooth reach.</li>
+<li>In Settings, Car, check that Send the battery to Google Maps is on.</li>
+<li>If your car's row says PAATH couldn't reach the car, or the car turned down PAATH's key, stand next to the car and tap PAIR AGAIN.</li>
+<li>If it says Google Maps support for this model is coming, PAATH sends Google Maps nothing yet. The arrival window works already.</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="media-buttons-went-to-tesla-player">
+<summary><span class="mk" aria-hidden="true"></span><span>The car's media buttons went to Tesla's own player</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>Holding the car's next or previous button makes Tesla switch to its own music player, and the car page's media control stops.</li>
+<li>Reload the car page to get it back. A short press or swipe on next or previous works as usual.</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="phone-stops-paath">
+<summary><span class="mk" aria-hidden="true"></span><span>PAATH stops by itself during a drive</span></summary>
+<div class="entry-body">
+<ol class="steps">
+<li>Your phone's battery saving can close PAATH while it streams. Tap BATTERY SETTINGS, open Battery (or App battery usage) and choose Unrestricted. Turn on Allow background activity if your phone shows it.</li>
+<li>Open your recent apps and lock PAATH's card (the lock icon, or press and hold the card), so the phone does not clear it.</li>
+<li><span class="tag tag-samsung">SAMSUNG</span> Samsung: in Settings, Battery, Background usage limits, add PAATH to Never sleeping apps.</li>
+<li>If it still stops, send us the log with SHARE LOG, in the next topic: Still stuck?</li>
+</ol>
+<p class="step-apart"><span class="tag tag-others">OTHER PHONES</span> OnePlus, OPPO and Realme: also allow Auto launch for PAATH, and turn off Sleep standby optimization in Settings, Battery.</p>
+<p class="step-apart"><span class="tag tag-others">OTHER PHONES</span> Xiaomi: set PAATH's Battery saver to No restrictions and turn on Autostart.</p>
+<p class="inapp">In the app: the BATTERY SETTINGS button on the HELP page.</p>
 </div>
 </details>
 <details class="entry" id="still-stuck">

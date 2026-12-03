@@ -60,6 +60,9 @@
 <li><a href="#hotspot-on-by-itself">נקודה חמה שנדלקת לבד</a></li>
 <li><a href="#what-is-normal">מה הוא מצב תקין</a></li>
 <li><a href="#the-connection-test">בדיקת החיבור</a></li>
+<li><a href="#battery-for-google-maps">סוללה למפות Google (Google Maps)</a></li>
+<li><a href="#the-arrival-window">חלון ההגעה</a></li>
+<li><a href="#open-the-car-destination-in-waze">פתיחת היעד של הרכב בווייז (Waze)</a></li>
 </ul>
 <p class="toc-h">משהו לא עובד</p>
 <ul>
@@ -73,6 +76,10 @@
 <li><a href="#no-sound-when-this-phone-is-the-screen">אין צליל כשהטלפון הזה הוא המסך</a></li>
 <li><a href="#phone-needs-to-cool-down-or-phone-is-hot">&quot;הטלפון צריך להתקרר&quot; או &quot;הטלפון חם&quot;</a></li>
 <li><a href="#older-tesla-with-an-intel-atom-processor">טסלה מדגם ישן יותר עם מעבד Intel Atom</a></li>
+<li><a href="#tesla-navigation-and-waze-both-speak">גם הניווט של טסלה וגם ווייז (Waze) מדברים</a></li>
+<li><a href="#google-maps-shows-no-battery">מפות Google (Google Maps) לא מציגות סוללה</a></li>
+<li><a href="#media-buttons-went-to-tesla-player">כפתורי המדיה של הרכב עברו לנגן של טסלה</a></li>
+<li><a href="#phone-stops-paath">PAATH נעצר מעצמו באמצע נסיעה</a></li>
 <li><a href="#still-stuck">עדיין תקועים?</a></li>
 </ul>
 </nav>
@@ -86,6 +93,7 @@
 <ul class="steps">
 <li>הטלפון שלכם מריץ את Android Auto כאילו הוא מחובר לרכב. PAATH לוקח את התמונה והאודיו ושולח אותם לדפדפן של הטסלה שלכם דרך הנקודה החמה של הטלפון. אתם מפעילים את Android Auto מהמסך של הרכב, והטלפון נשאר בכיס.</li>
 <li>PAATH הינו פרוייקט חינמי ומסופק כמו שהוא, ללא אחריות. האחריות בזמן הנהיגה נשארת בידיים שלכם; פעלו לפי החוק המקומי לגבי מסכים ברכב.</li>
+<li>שמע: בהגדרות, וידאו ושמע, בוחרים איפה האודיו של Android Auto מתנגן: בדף הרכב, בבלוטות' של הרכב או בטלפון הזה. עם הטלפון הזה, הנגן של הרכב עצמו (כמו Spotify) ממשיך לנגן וההנחיות הקוליות של הניווט נשמעות מהרמקול של הטלפון.</li>
 </ul>
 
 </div>
@@ -110,6 +118,7 @@
 <ul class="steps">
 <li>השתמשו בתדר 5 GHz אם הטלפון מציע אותו והרכב מתחבר אליו.</li>
 <li>אחרת השתמשו בתדר 2.4 GHz וקבעו את ערוץ שידור (Broadcast channel) על 11.</li>
+<li>בתדר 2.4 GHz, מוזיקה שמתנגנת בבלוטות' עלולה למנוע מהרכב להתחבר לנקודה החמה. עם השמעת האודיו בבלוטות' והפעלה אוטומטית: בהגדרות, רכב, הפעילו את השהיית המוזיקה עד שהרכב מתחבר. אפליקציית PAATH משהה את המוזיקה עד שהרכב מתחבר.</li>
 <li><span class="tag tag-samsung">סמסונג</span> ההגדרה ערוץ שידור (Broadcast channel) נמצאת אחרי הקשה על תדר (Band), תחת מתקדם (Advanced), ומופיעה רק כשנתב אלחוטי נייד אוטומטי (Auto Hotspot) ושיתוף Wi-Fi (Wi-Fi sharing) כבויים. שינוי נכנס לתוקף אחרי שמכבים ומפעילים את נתב אלחוטי נייד (Mobile Hotspot).</li>
 <li><span class="tag tag-others">טלפונים אחרים</span> חפשו בהגדרות של הנקודה החמה אפשרות של ערוץ או ערוץ שידור. לא בכל טלפון יש אותה.</li>
 <li>השאירו את הנתונים הניידים פועלים. הרכב עוזב תוך שנייה נקודה חמה שאין בה אינטרנט.</li>
@@ -159,6 +168,47 @@
 <li>הריצו אותה שוב בהגדרות, וידאו ושמע, כשהאפליקציה PAATH פתוחה ברכב.</li>
 </ul>
 <p class="inapp">באפליקציה: הכפתור הגדרות וידאו ושמע בעמוד העזרה.</p>
+</div>
+</details>
+<details class="entry" id="battery-for-google-maps">
+<summary><span class="mk" aria-hidden="true"></span><span>סוללה למפות Google (Google Maps)</span></summary>
+<div class="entry-body">
+<ol class="steps">
+<li>מפות Google (Google Maps) יכולות להציג את הסוללה של הטסלה בהגעה ולהציע עצירות טעינה. PAATH קורא את הסוללה מהרכב דרך הבלוטות' ומעביר אותה למפות Google (Google Maps) כל עוד Android Auto פועל. נדרשת גרסת Android 13 ומעלה.</li>
+<li>בהגדרות, רכב, הקישו על הגדרה בשורת הסוללה של הרכב (גם ההגדרה הראשונית מציעה זאת).</li>
+<li>כוונו את המצלמה אל מספר השלדה (VIN): הוא מופיע על התווית שבמסגרת הדלת של הנהג, ומסך הרכב מציג אותו תחת בקרות (Controls) ואז תוכנה (Software). אפשר גם להדביק אותו מאפליקציית טסלה או להקליד אותו.</li>
+<li>הישארו ליד הרכב והעירו אותו: פתחו דלת או געו במסך שלו. הקישו על חיפוש הרכב ובחרו בו ברשימה של Android.</li>
+<li>הניחו את כרטיס המפתח על הקונסולה, מאחורי מחזיקי הכוסות, ואז אשרו את המפתח החדש במסך הרכב.</li>
+<li>המפתח של PAATH רק קורא: הוא אף פעם לא פותח את הרכב ולא נוהג בו. PAATH קורא את הרכב כל 30 שניות כל עוד Android Auto פועל.</li>
+<li>כדי להפסיק לשלוח את הסוללה, כבו את שליחת הסוללה אל מפות Google (Google Maps). כדי להסיר את המפתח, הקישו על מחיקת המפתח מהטלפון, ואז הסירו אותו תחת נעילה (Locks) במסך הרכב.</li>
+</ol>
+
+</div>
+</details>
+<details class="entry" id="the-arrival-window">
+<summary><span class="mk" aria-hidden="true"></span><span>חלון ההגעה</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>כשלניווט של הרכב עצמו יש יעד, חלון שקוף בדף הרכב מציג את הסוללה בהגעה, את שעת ההגעה ואת המרחק שנותר.</li>
+<li>גררו אותו בכותרת שלו. הכפתור שבסוף הכותרת מקפל אותו לגלולת סוללה קטנה; המחוון קובע כמה הוא שקוף.</li>
+<li>הפעילו או כבו אותו בהגדרות, רכב, עם חלון הגעה בדף הרכב. הוא דורש את המפתח של PAATH על הרכב (ראו סוללה למפות Google).</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="open-the-car-destination-in-waze">
+<summary><span class="mk" aria-hidden="true"></span><span>פתיחת היעד של הרכב בווייז (Waze)</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>הגדירו יעד במסך הרכב. הקישו בחלון ההגעה על הכפתור לפתיחה בווייז (Waze): ווייז (Waze) מתחיל את המסלול, ופותחים את ווייז (Waze) בדף הרכב כדי לראות אותו.</li>
+<li>PAATH אף פעם לא פותח אותו כשהטלפון נעול. כשמשתמשים בטלפון הוא נפתח מיד; כשהטלפון נעול, החלון אומר זאת והמסלול נפתח ברגע שפותחים את הנעילה.</li>
+<li>כדי שייפתח גם כשהמסך כבוי, השאירו את הטלפון לא נעול ברכב: בהגדרות, רכב, הקישו על הצגת ההדרכה ליד השארת הטלפון לא נעול ברכב.</li>
+<li>פתיחת היעד של הרכב באופן אוטומטי (הגדרות, רכב, חלון ההגעה) פותחת כל יעד חדש בווייז (Waze) מעצמה.</li>
+<li>כיבוי המסך כשהמסלול מתחיל: אם PAATH הדליק את המסך כדי לפתוח את המסלול, הוא מכבה אותו שוב כשווייז (Waze) מתחיל את המסלול. הוא משתמש בשירות נגישות של Android, ושואל אתכם קודם.</li>
+<li>אפליקציית ניווט: אוטומטי לומד באיזו אפליקציה מנווטים בתוך Android Auto. עם מפות Google (Google Maps) לא נשלח דבר: מפות Google מציגות את הסוללה בהגעה בעצמן.</li>
+<li>כשיש במסלול של הרכב עצירה בסופרצ'רג'ר (Supercharger), ווייז (Waze) מנווט קודם אל העצירה.</li>
+</ul>
+
 </div>
 </details>
 </section>
@@ -269,6 +319,52 @@
 <li>כדי לראות את המעבד של הרכב: בקרות (Controls), תוכנה (Software), מידע נוסף על הרכב (Additional Vehicle Information).</li>
 </ol>
 <p class="inapp">באפליקציה: הכפתור הגדרות וידאו ושמע בעמוד העזרה.</p>
+</div>
+</details>
+<details class="entry" id="tesla-navigation-and-waze-both-speak">
+<summary><span class="mk" aria-hidden="true"></span><span>גם הניווט של טסלה וגם ווייז (Waze) מדברים</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>כאשר PAATH פותח את היעד של הרכב בווייז (Waze) מחלון ההגעה, גם הניווט של טסלה ממשיך להנחות.</li>
+<li>השתיקו את קול הניווט של טסלה כדי שרק ווייז (Waze) ידבר. השאירו את המסלול בניווט של טסלה: הסוללה בהגעה מחושבת לפיו.</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="google-maps-shows-no-battery">
+<summary><span class="mk" aria-hidden="true"></span><span>מפות Google (Google Maps) לא מציגות סוללה</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>הסוללה מגיעה למפות Google (Google Maps) רק כל עוד Android Auto פועל דרך PAATH והרכב בטווח הבלוטות'.</li>
+<li>בהגדרות, רכב, בדקו ששליחת הסוללה אל מפות Google (Google Maps) מופעלת.</li>
+<li>אם שורת הרכב אומרת שאי אפשר היה להגיע לרכב, או שהרכב לא קיבל את המפתח של PAATH, עמדו ליד הרכב והקישו על צימוד מחדש.</li>
+<li>אם כתוב שהתמיכה במפות Google (Google Maps) לדגם הזה בדרך, PAATH עדיין לא שולח דבר למפות Google. חלון ההגעה כבר עובד.</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="media-buttons-went-to-tesla-player">
+<summary><span class="mk" aria-hidden="true"></span><span>כפתורי המדיה של הרכב עברו לנגן של טסלה</span></summary>
+<div class="entry-body">
+<ul class="steps">
+<li>לחיצה ארוכה על הכפתור הבא או הקודם ברכב מעבירה את טסלה לנגן המוזיקה שלה, ושליטת המדיה של דף הרכב נעצרת.</li>
+<li>טענו מחדש את דף הרכב כדי להחזיר אותה. לחיצה קצרה או החלקה על הבא או הקודם עובדות כרגיל.</li>
+</ul>
+
+</div>
+</details>
+<details class="entry" id="phone-stops-paath">
+<summary><span class="mk" aria-hidden="true"></span><span>PAATH נעצר מעצמו באמצע נסיעה</span></summary>
+<div class="entry-body">
+<ol class="steps">
+<li>חיסכון הסוללה של הטלפון יכול לסגור את PAATH בזמן שהוא משדר. הקישו על הגדרות סוללה, פתחו את סוללה (Battery, או שימוש בסוללה של האפליקציה, App battery usage) ובחרו ללא הגבלה (Unrestricted). אם הטלפון מציג את האפשרות, הפעילו גם פעילות ברקע (Allow background activity).</li>
+<li>פתחו את האפליקציות האחרונות ונעלו את הכרטיס של PAATH (סמל המנעול, או לחיצה ארוכה על הכרטיס), כדי שהטלפון לא ינקה אותו.</li>
+<li><span class="tag tag-samsung">סמסונג</span> Samsung: בהגדרות, סוללה, הגבלות שימוש ברקע (Background usage limits), הוסיפו את PAATH לאפליקציות שאף פעם לא נרדמות (Never sleeping apps).</li>
+<li>אם הוא עדיין נעצר, שלחו לנו את היומן עם שיתוף קובץ אבחון, בנושא הבא: עדיין תקועים?</li>
+</ol>
+<p class="step-apart"><span class="tag tag-others">טלפונים אחרים</span> OnePlus, OPPO וגם Realme: אפשרו גם הפעלה אוטומטית (Auto launch) עבור PAATH, וכבו את אופטימיזציית שינה במצב המתנה (Sleep standby optimization) בהגדרות, סוללה.</p>
+<p class="step-apart"><span class="tag tag-others">טלפונים אחרים</span> Xiaomi: הגדירו את חיסכון הסוללה של PAATH ללא הגבלות (No restrictions) והפעילו הפעלה אוטומטית (Autostart).</p>
+<p class="inapp">באפליקציה: הכפתור הגדרות סוללה בעמוד העזרה.</p>
 </div>
 </details>
 <details class="entry" id="still-stuck">
